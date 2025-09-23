@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Ander Ikaslea
+I am Ivan Quesada
 
 Find here my [Linkedin](https://linkeding.com/in/ivan)
 
